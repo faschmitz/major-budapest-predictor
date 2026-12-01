@@ -35,6 +35,16 @@ window.BOLAO_CONFIG = {
                 zero_three: ["Lynn Vision", "Imperial"],
                 advance: ["Nemiga", "Ninjas in Pyjamas", "Natus Vincere", "THE ONE", "PVISION", "Liquid"]
             }
+        },
+        {
+            id: "singapore_s3",
+            label: "Stage 3",
+            predictionsPage: "singapore_s3.html",
+            modelPicks: {
+                three_zero: ["Vitality", "MOUZ"],
+                zero_three: ["100 Thieves", "Astralis"],
+                advance: ["Spirit", "Aurora", "Falcons", "FUT", "BB Team", "FURIA"]
+            }
         }
     ]
 };
